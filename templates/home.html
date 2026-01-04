@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<section class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content">
+            <h1>Train Hard.<br><span>Stay Fit.</span><br>Be Strong.</h1>
+            <p>India’s Premium Fitness Platform for Strength, Discipline & Lifestyle</p>
+
+            <div class="hero-buttons">
+                <a href="{% url 'membership' %}" class="btn primary">Join Now</a>
+                <a href="{% url 'courses' %}" class="btn secondary">Explore Programs</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

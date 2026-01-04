@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Our Programs</h1>
+
+<div class="course-box">
+    {% for course in courses %}
+    <div class="card">
+        <img src="{{ course.image.url }}">
+        <h3>{{ course.title }}</h3>
+        <p>{{ course.duration }}</p>
+        <p>₹ {{ course.price }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

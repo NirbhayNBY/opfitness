@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Our Trainers</h1>
+
+<div class="trainer-box">
+    {% for trainer in trainers %}
+    <div class="trainer-card">
+        <img src="{{ trainer.image.url }}">
+        <h3>{{ trainer.name }}</h3>
+        <p>{{ trainer.specialization }}</p>
+        <p>{{ trainer.experience }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
